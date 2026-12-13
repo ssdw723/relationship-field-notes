@@ -1,0 +1,406 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f6f2ea">
+<title>你在人际关系中，通常扮演什么角色？｜关系观察室</title>
+<style>
+:root{--bg:#f6f2ea;--paper:#fffdf8;--ink:#252b28;--muted:#777b72;--line:#ded8cc;--clay:#b96d55;--clay-light:#f2e5dc;--sage:#e4eae1;--sage-ink:#536e59;--gold:#eee8d9;--blue:#dce6e9;--shadow:0 12px 36px rgba(49,43,34,.07);--serif:Georgia,"Songti SC","STSong",serif;--sans:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);-webkit-font-smoothing:antialiased}button{font:inherit}button:focus-visible{outline:3px solid rgba(185,109,85,.28);outline-offset:3px}.wrap{width:min(1120px,calc(100% - 44px));margin:auto}.topbar{height:76px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between}.brand{display:flex;gap:11px;align-items:center}.brandmark{width:37px;height:37px;border:1px solid #d7a18f;border-radius:50%;display:grid;place-items:center;color:var(--clay);font-size:19px}.brand strong{display:block;font-size:14px;letter-spacing:.1em}.brand small{display:block;margin-top:3px;font:8px var(--sans);letter-spacing:.15em;color:var(--muted)}.topmeta{font-size:10px;letter-spacing:.08em;color:var(--muted)}.hero{min-height:560px;padding:68px 0 56px;display:grid;grid-template-columns:1.08fr .92fr;gap:35px;align-items:center}.eyebrow{display:flex;align-items:center;gap:9px;color:var(--clay);font-size:11px;letter-spacing:.1em}.eyebrow:before{content:"";width:23px;height:1px;background:var(--clay)}h1,h2,h3,p{margin-top:0}.hero h1{font:500 clamp(39px,5vw,62px)/1.28 var(--serif);letter-spacing:-.04em;margin:23px 0 18px}.hero h1 em,.result-intro h1 em{font-style:normal;color:var(--clay)}.lead{max-width:540px;color:#6e716a;font-size:14px;line-height:2}.actions{display:flex;align-items:center;gap:16px;margin-top:30px}.primary{border:0;border-radius:99px;padding:15px 23px;background:var(--clay);color:white;display:inline-flex;gap:13px;align-items:center;justify-content:center;cursor:pointer;font-size:13px;font-weight:650;box-shadow:0 7px 18px rgba(185,109,85,.2);transition:.18s}.primary:hover{transform:translateY(-2px);background:#a95e48}.note{font-size:10px;color:var(--muted)}.stats{display:flex;gap:23px;align-items:center;margin-top:49px}.stats div{display:flex;flex-direction:column;gap:3px}.stats b{font:27px var(--serif)}.stats span{font-size:10px;color:var(--muted)}.stats i{height:30px;width:1px;background:var(--line)}.art{height:430px;position:relative;display:grid;place-items:center}.orbit{position:absolute;border:1px solid rgba(185,109,85,.23);border-radius:50%;width:310px;height:310px;transform:scaleX(1.18) rotate(-18deg)}.orbit.two{width:225px;height:225px;border-color:rgba(110,137,117,.3);transform:scaleX(1.3) rotate(28deg)}.core{width:130px;height:130px;border:1px solid #dfb9a9;border-radius:50%;background:#fbf8f1;box-shadow:var(--shadow);display:flex;align-items:center;justify-content:center;flex-direction:column;color:var(--clay);font-size:28px;z-index:1}.core span{font:16px/1.4 var(--serif);color:var(--ink);text-align:center;margin-top:4px}.bubble{position:absolute;z-index:2;display:flex;align-items:center;gap:9px;background:rgba(255,253,248,.96);border:1px solid var(--line);border-radius:13px;padding:10px 13px;box-shadow:var(--shadow);min-width:130px}.bubble i{font-style:normal;width:31px;height:31px;border-radius:10px;display:grid;place-items:center;background:var(--clay-light);color:var(--clay);font-size:13px}.bubble:nth-of-type(4) i{background:var(--sage);color:var(--sage-ink)}.bubble:nth-of-type(5) i{background:var(--gold);color:#806b46}.bubble:nth-of-type(6) i{background:var(--blue);color:#536e79}.bubble b{display:block;font-size:11px}.bubble small{display:block;color:var(--muted);font-size:9px;margin-top:2px}.b1{top:37px;left:2%}.b2{top:83px;right:0}.b3{bottom:68px;left:0}.b4{bottom:25px;right:3%}.artcaption{position:absolute;right:15%;top:49%;font:12px/1.7 var(--serif);color:var(--muted)}.section{padding:64px 0 72px;border-top:1px solid var(--line)}.section-kicker,.kicker{font:9px var(--sans);letter-spacing:.14em;color:var(--clay)}.section h2{font:500 clamp(28px,3.5vw,40px)/1.35 var(--serif);margin:15px 0 0}.features{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;margin-top:34px}.feature{padding:24px;border:1px solid var(--line);border-radius:15px;background:rgba(255,253,248,.7);min-height:190px}.feature-icon{width:39px;height:39px;border-radius:12px;background:var(--clay-light);color:var(--clay);display:grid;place-items:center;font-size:18px;margin-bottom:19px}.feature:nth-child(2) .feature-icon{background:var(--sage);color:var(--sage-ink)}.feature:nth-child(3) .feature-icon{background:var(--gold);color:#806b46}.feature small{font:8px var(--sans);letter-spacing:.12em;color:var(--muted)}.feature h3{font-size:15px;margin:8px 0}.feature p{font-size:11px;line-height:1.9;color:var(--muted);margin:0}.method{display:grid;grid-template-columns:.8fr 1.2fr;gap:65px}.method-intro p{font-size:12px;line-height:2;color:var(--muted);max-width:300px;margin-top:18px}.dim-list{border-top:1px solid var(--line)}.dim-row{min-height:68px;border-bottom:1px solid var(--line);display:grid;grid-template-columns:37px 1fr auto;align-items:center;gap:10px}.dim-no{font:19px var(--serif);color:var(--clay)}.dim-row b{font-size:12px}.dim-row p{font-size:10px;color:var(--muted);margin:4px 0 0;line-height:1.5}.dim-range{font:9px monospace;color:var(--muted)}.invite{padding:34px 39px;background:#e9e7dd;border-radius:17px;margin:0 auto 55px;display:flex;justify-content:space-between;align-items:center;gap:20px}.invite h2{font:500 27px/1.4 var(--serif);margin:10px 0 0}.footer{border-top:1px solid var(--line);padding:17px 0 24px;display:flex;justify-content:space-between;gap:15px;font-size:9px;color:var(--muted)}
+/* quiz */
+#quiz,#result{display:none}.quiz{padding:28px 0 65px}.quiz-head{display:grid;grid-template-columns:1fr 1fr 1fr;align-items:center;color:var(--muted);font:9px monospace;letter-spacing:.08em}.quiz-head>span:nth-child(2){text-align:center}.quiz-head>span:last-child{text-align:right;font:11px var(--sans);letter-spacing:0}.quiz-head b{color:var(--ink)}.text-button{border:0;background:none;color:var(--muted);padding:5px 0;cursor:pointer;font-size:11px}.text-button:hover{color:var(--clay)}.progress{height:3px;background:#e5dfd5;border-radius:5px;margin-top:18px;overflow:hidden}.progress>div{height:100%;width:0;background:var(--clay);transition:width .2s}.quiz-layout{display:block;max-width:700px;margin:0 auto;padding-top:55px}.quiz-aside{display:none}.aside-label{font:9px monospace;letter-spacing:.14em;color:var(--clay)}.big-count{font:52px var(--serif);margin-top:12px}.big-count small{font:12px var(--sans);color:var(--muted)}.aside-desc{font-size:10px;line-height:1.8;color:var(--muted);max-width:180px;margin:9px 0 25px}.dimension-progress{display:none}.dim-progress{display:none;grid-template-columns:22px 1fr auto;gap:7px;align-items:center;padding:9px 7px;border-radius:8px;font-size:10px;color:#85877f}.dim-progress.active{background:#ece8df;color:var(--ink)}.dim-progress .num{width:20px;height:20px;border:1px solid var(--line);border-radius:50%;display:grid;place-items:center;font:8px monospace}.dim-progress.active .num{border-color:var(--clay);color:var(--clay)}.dim-progress small{font:8px monospace;color:var(--muted)}.question{max-width:700px;margin:0 auto}.question-count-label{font:10px var(--sans);letter-spacing:0;color:var(--muted)}.question-meta{display:flex;justify-content:space-between;align-items:center;color:var(--muted);font:9px monospace;letter-spacing:.1em}.tag{background:var(--sage);color:var(--sage-ink);border-radius:99px;padding:6px 10px;font:10px var(--sans);letter-spacing:0}.question h2{font:500 clamp(24px,3vw,34px)/1.55 var(--serif);margin:24px 0 9px;letter-spacing:-.02em}.hint{font-size:10px;color:var(--muted);margin-bottom:22px}.options{display:grid;gap:9px}.option{width:100%;min-height:64px;border:1px solid var(--line);border-radius:11px;background:rgba(255,253,248,.8);display:grid;grid-template-columns:31px 1fr 20px;gap:12px;align-items:center;text-align:left;padding:12px 15px;cursor:pointer;transition:.15s}.option:hover{border-color:#c99481;transform:translateX(2px)}.option.selected{border-color:var(--clay);background:#f5ebe5;box-shadow:0 0 0 2px rgba(185,109,85,.07)}.option-letter{width:28px;height:28px;border:1px solid var(--line);border-radius:50%;display:grid;place-items:center;font:10px monospace;color:var(--muted)}.option.selected .option-letter{border-color:var(--clay);color:var(--clay);background:#fffaf5}.option-text{font-size:11px;line-height:1.8}.option-check{color:#b2afa6;font-size:15px}.option.selected .option-check{color:var(--clay)}.quiz-controls{display:flex;justify-content:space-between;align-items:center;margin-top:25px}.prev{border:0;background:none;color:var(--muted);padding:12px 0;cursor:pointer;font-size:11px}.prev:disabled{opacity:.3;cursor:not-allowed}.next{border:0;border-radius:99px;background:var(--clay);color:white;padding:12px 19px;display:flex;gap:10px;align-items:center;cursor:pointer;font-size:11px}.next:disabled{opacity:.4;cursor:not-allowed}.warning{font-size:10px;color:var(--clay);margin-right:12px}.mobile-count{display:none}
+/* result */
+.result{padding:30px 0 65px}.result-top{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line);padding-bottom:15px}.result-top>span{font:9px monospace;letter-spacing:.12em;color:var(--clay)}.result-intro{padding:48px 0 28px}.result-pill{display:inline-flex;gap:7px;align-items:center;border-radius:99px;background:var(--clay-light);padding:7px 11px;color:var(--clay);font-size:10px}.result-intro h1{font:500 clamp(36px,4.5vw,54px)/1.25 var(--serif);margin:17px 0 9px}.result-intro p{font-size:11px;line-height:1.8;color:var(--muted);margin:0}.primary-card{position:relative;overflow:hidden;padding:25px 30px 0;border:1px solid #d8c9bc;border-radius:17px;background:#eee7dd}.primary-card:after{content:"";position:absolute;width:280px;height:280px;right:-65px;top:-95px;border:1px solid rgba(185,109,85,.2);border-radius:50%;box-shadow:0 0 0 30px rgba(185,109,85,.035),0 0 0 60px rgba(185,109,85,.025);pointer-events:none}.card-kicker{display:flex;justify-content:space-between;font:9px monospace;letter-spacing:.13em;color:#8a756a}.primary-body{position:relative;z-index:1;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:26px 0 27px}.primary-body h2{font:500 clamp(34px,4.5vw,50px) var(--serif);margin:0}.tagline{color:var(--clay);font-size:12px;margin:9px 0 12px}.summary{font-size:11px;line-height:2;color:#676960;max-width:650px;margin:0}.seal{flex:0 0 100px;width:100px;height:100px;border:1px solid #cf9c89;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;color:var(--clay);background:rgba(255,253,248,.45)}.seal strong{font:34px var(--serif)}.seal small{font:8px monospace;letter-spacing:.15em}.tie{position:relative;z-index:1;font-size:10px;color:#856a5c;margin:0 0 13px}.secondary{position:relative;z-index:1;margin:0 -30px;padding:15px 30px;background:rgba(255,253,248,.48);border-top:1px solid #d9cfc2;display:grid;grid-template-columns:110px auto 1fr;gap:12px;align-items:center}.secondary span{font-size:10px;color:var(--muted)}.secondary strong{font-size:12px}.secondary small{font-size:10px;color:var(--muted)}.report-grid{display:grid;grid-template-columns:1fr 1fr;gap:15px;margin-top:16px}.report-card{border:1px solid var(--line);border-radius:14px;background:var(--paper);padding:23px;min-height:330px}.report-card .kicker{font-size:8px}.report-card h3,.insight h3{font-size:16px;margin:9px 0 5px}.report-sub{font-size:10px;color:var(--muted);margin:0}.radar-wrap{display:grid;place-items:center;margin-top:4px}.radar{width:min(100%,290px);height:auto;overflow:visible}.radar-grid{fill:none;stroke:#e7e1d7;stroke-width:1}.radar-axis{stroke:#e4ded4;stroke-width:1}.radar-area{fill:rgba(185,109,85,.16);stroke:var(--clay);stroke-width:2}.radar-dot{fill:var(--clay);stroke:#fffdf8;stroke-width:2}.radar-label{font:9px var(--sans);fill:#777b72}.radar-note{font-size:9px;line-height:1.7;color:var(--muted);text-align:center}.score-list{display:grid;gap:17px;margin-top:24px}.score-label{display:flex;justify-content:space-between;font-size:10px;margin-bottom:7px}.score-label b{font:12px monospace}.score-label small{color:var(--muted);font-size:9px}.score-track{height:5px;background:#eee9df;border-radius:9px;overflow:hidden}.score-fill{height:100%;border-radius:9px;background:var(--clay)}.score-item:nth-child(2n) .score-fill{background:#78917d}.insights{display:grid;grid-template-columns:1fr 1fr;gap:15px;margin-top:15px}.insight{padding:22px 23px;border:1px solid var(--line);border-radius:14px;background:rgba(255,253,248,.72);min-height:155px}.insight .kicker{font-size:8px}.insight p{font-size:11px;line-height:1.9;color:#686c64;margin:8px 0 0}.insight ul{padding-left:17px;margin:11px 0 0;color:#686c64;font-size:11px;line-height:2}.secondary-detail{display:flex;justify-content:space-between;gap:20px;align-items:center;padding:22px 25px;margin-top:15px;border-radius:14px;background:#e6e9df}.secondary-detail h3{font:500 23px var(--serif);margin:8px 0}.secondary-detail p{font-size:10px;line-height:1.8;color:#697368;margin:0;max-width:780px}.secondary-detail .code{font:22px var(--serif);color:#718875}.personal-note{margin-top:15px;padding:24px 26px;border:1px solid #dfd4c5;border-radius:14px;background:#f0e9dd}.personal-note h3{font:500 19px var(--serif);margin:9px 0 10px}.personal-note p{font:500 16px/1.9 var(--serif);color:#665d52;margin:0}.result-actions{display:flex;align-items:center;justify-content:space-between;gap:20px;margin-top:25px;padding:22px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.result-actions h3{font-size:14px;margin:8px 0 0}.save-long-button{white-space:nowrap}.buttons{display:flex;gap:9px}.secondary-button{border:1px solid var(--line);border-radius:99px;background:transparent;padding:12px 17px;display:flex;gap:8px;align-items:center;font-size:10px;cursor:pointer;color:var(--ink)}.secondary-button:hover{border-color:var(--clay);color:var(--clay)}.result-notice{margin-top:12px;font-size:10px;color:var(--clay)}.disclaimer{margin-top:22px;font-size:9px;line-height:1.8;color:var(--muted)}.result-bottom{display:flex;justify-content:space-between;align-items:center;margin-top:22px;color:var(--muted);font-size:9px}
+@media(max-width:760px){.wrap{width:min(100% - 34px,560px)}.topbar{height:65px}.topmeta{font-size:8px}.hero{min-height:0;padding:48px 0 38px;grid-template-columns:1fr;gap:5px}.hero h1{font-size:clamp(36px,10vw,49px);margin:19px 0 15px}.lead{font-size:12px;line-height:1.9}.actions{margin-top:23px;flex-wrap:wrap}.primary{min-height:47px;padding:13px 20px}.stats{margin-top:29px;gap:18px}.stats b{font-size:23px}.art{height:300px;margin-top:7px}.orbit{width:230px;height:230px}.orbit.two{width:170px;height:170px}.core{width:105px;height:105px;font-size:23px}.core span{font-size:14px}.bubble{min-width:112px;padding:8px 10px;gap:7px}.bubble i{width:27px;height:27px}.bubble b{font-size:10px}.bubble small{font-size:8px}.b1{top:15px;left:0}.b2{top:48px;right:0}.b3{bottom:47px;left:0}.b4{bottom:15px;right:0}.artcaption{right:16%;top:50%;font-size:10px}.section{padding:44px 0 48px}.section h2{font-size:30px}.features{grid-template-columns:1fr;gap:10px;margin-top:24px}.feature{min-height:0;padding:19px;display:grid;grid-template-columns:40px 1fr;column-gap:13px}.feature-icon{grid-row:1/4;margin:0}.feature small{align-self:end}.feature h3{margin:4px 0}.feature p{grid-column:2}.method{grid-template-columns:1fr;gap:23px}.method-intro p{margin-top:11px}.dim-row{min-height:66px}.invite{width:calc(100% - 34px);padding:23px 20px;align-items:flex-start;flex-direction:column;margin-bottom:35px}.invite h2{font-size:23px}.footer{width:calc(100% - 34px);flex-direction:column;gap:7px;font-size:8px}.quiz{padding:19px 0 45px}.quiz-head{grid-template-columns:1fr auto}.quiz-head>span:nth-child(2){display:none}.quiz-layout{display:block;padding-top:28px}.quiz-aside{display:none}.question h2{font-size:25px;line-height:1.5;margin-top:19px}.hint{font-size:10px;line-height:1.7}.option{min-height:65px;padding:11px 12px;grid-template-columns:28px 1fr 17px;gap:9px}.option-text{font-size:11px}.option-letter{width:26px;height:26px}.quiz-controls{margin-top:20px}.next{padding:12px 16px}.warning{font-size:9px}.mobile-count{display:block;text-align:center;margin-top:18px;font-size:9px;color:var(--muted)}.result{padding:20px 0 45px}.result-top>span{font-size:7px}.result-intro{padding:34px 0 22px}.result-intro h1{font-size:39px}.primary-card{padding:20px 18px 0}.primary-body{align-items:flex-start;padding:21px 0}.primary-body h2{font-size:35px}.summary{font-size:10px}.seal{width:70px;height:70px;flex-basis:70px}.seal strong{font-size:26px}.secondary{margin:0 -18px;padding:13px 18px;grid-template-columns:90px auto;gap:6px}.secondary small{grid-column:2}.report-grid,.insights{grid-template-columns:1fr;gap:10px}.report-card{min-height:0;padding:19px}.radar{max-width:270px}.score-list{gap:14px}.insight{min-height:0;padding:19px}.secondary-detail{padding:18px;align-items:flex-start}.secondary-detail h3{font-size:20px}.result-actions{align-items:flex-start;flex-direction:column}.save-long-button{width:100%}.result-bottom{font-size:8px}}
+@media(max-width:390px){.wrap{width:calc(100% - 28px)}.hero h1{font-size:35px}.art{height:270px}.bubble{min-width:104px}.primary-body h2{font-size:31px}.seal{width:62px;height:62px;flex-basis:62px}.secondary{grid-template-columns:1fr auto}.secondary small{grid-column:1/-1}}
+
+.sr-only{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.gate-overlay{position:fixed;inset:0;z-index:1000;display:none;align-items:center;justify-content:center;padding:22px;background:rgba(36,39,34,.48);backdrop-filter:blur(5px);-webkit-backdrop-filter:blur(5px)}
+.gate-overlay.open{display:flex}
+.gate-dialog{position:relative;width:min(100%,420px);padding:36px 34px 29px;border:1px solid #e0d8cc;border-radius:20px;background:#fffdf8;box-shadow:0 24px 80px rgba(30,30,25,.2);text-align:center;animation:gateRise .2s ease-out}
+@keyframes gateRise{from{opacity:0;transform:translateY(10px) scale(.985)}to{opacity:1;transform:translateY(0) scale(1)}}
+.gate-close{position:absolute;top:13px;right:15px;width:32px;height:32px;border:0;border-radius:50%;background:transparent;color:#888980;font-size:24px;line-height:1;cursor:pointer}
+.gate-close:hover{background:#f2eee7;color:var(--ink)}
+.gate-mark{width:48px;height:48px;margin:0 auto 17px;border:1px solid #d7a18f;border-radius:50%;display:grid;place-items:center;color:var(--clay);font-size:23px}
+.gate-eyebrow{font:9px monospace;letter-spacing:.16em;color:var(--clay)}
+.gate-dialog h2{font:500 25px/1.45 var(--serif);margin:13px 0 8px}
+.gate-dialog>p{font-size:11px;line-height:1.8;color:var(--muted);margin:0}
+.gate-form{margin-top:22px}
+.gate-form input{width:100%;height:54px;border:1px solid var(--line);border-radius:11px;background:#faf8f2;color:var(--ink);font:600 22px monospace;letter-spacing:.35em;text-align:center;outline:none;transition:border-color .15s,box-shadow .15s}
+.gate-form input:focus{border-color:var(--clay);box-shadow:0 0 0 3px rgba(185,109,85,.11)}
+.gate-form input::placeholder{font:11px var(--sans);letter-spacing:.04em;color:#a2a197}
+.gate-error{min-height:22px;padding-top:6px;color:#b34f43;font-size:10px;text-align:left}
+.gate-submit{width:100%;min-height:48px;margin-top:4px}
+.gate-cancel{margin-top:16px;padding:8px 15px;border:0;background:transparent;color:var(--muted);font-size:10px;cursor:pointer}
+.gate-cancel:hover{color:var(--clay)}
+@media(max-width:760px){
+ .gate-overlay{align-items:flex-end;padding:12px}
+ .gate-dialog{width:100%;max-width:520px;margin:0 auto;padding:31px 22px calc(22px + env(safe-area-inset-bottom));border-radius:20px 20px 14px 14px}
+ .gate-dialog h2{font-size:23px}
+ .gate-form input{height:56px;font-size:24px}
+ .gate-submit{min-height:50px}
+}
+
+</style>
+</head>
+<body>
+<header class="topbar wrap"><div class="brand"><span class="brandmark">⌘</span><span><strong>关系观察室</strong><small>RELATIONSHIP FIELD NOTES</small></span></div><div class="topmeta">自我探索测试 · NO.01</div></header>
+
+<div class="gate-overlay" id="codeGate" aria-hidden="true">
+  <section class="gate-dialog" role="dialog" aria-modal="true" aria-labelledby="gateTitle">
+    <button class="gate-close" type="button" onclick="closeCodeGate()" aria-label="关闭">×</button>
+    <div class="gate-mark">⌘</div>
+    <div class="gate-eyebrow">RELATIONSHIP FIELD NOTES</div>
+    <h2 id="gateTitle">进入测试前，请输入验证码</h2>
+    <p>输入正确的验证码，即可开始这次关系探索。</p>
+    <form class="gate-form" onsubmit="verifyCode(event)">
+      <label class="sr-only" for="accessCode">四位验证码</label>
+      <input id="accessCode" type="text" inputmode="numeric" pattern="[0-9]*" maxlength="4"
+             autocomplete="one-time-code" placeholder="请输入 4 位数字" aria-describedby="gateError">
+      <div class="gate-error" id="gateError" role="alert"></div>
+      <button class="primary gate-submit" type="submit">确认并开始 <span>→</span></button>
+    </form>
+    <button class="gate-cancel" type="button" onclick="closeCodeGate()">暂时不测</button>
+  </section>
+</div>
+
+<main>
+<section id="intro">
+  <div class="hero wrap">
+    <div><div class="eyebrow">一份关于相处方式的观察记录</div><h1>你在人际关系中，<br><em>通常扮演什么角色？</em></h1><p class="lead">在一段关系里，有人主动连接，有人安静倾听，有人推动事情，也有人先观察再靠近。通过 24 个日常情境，看看你习惯以什么方式与人相处。</p><div class="actions"><button class="primary" onclick="startQuiz()">开始探索 <span>→</span></button><span class="note">约 5—8 分钟 · 没有标准答案</span></div><div class="stats"><div><b>24</b><span>道情境题</span></div><i></i><div><b>5—8</b><span>分钟完成</span></div><i></i><div><b>01</b><span>份个人画像</span></div></div></div>
+    <div class="art"><div class="orbit"></div><div class="orbit two"></div><div class="core">⌘<span>人与人<br>之间</span></div><div class="bubble b1"><i>连</i><span><b>连接</b><small>主动靠近</small></span></div><div class="bubble b2"><i>听</i><span><b>倾听</b><small>回应情绪</small></span></div><div class="bubble b3"><i>推</i><span><b>推动</b><small>组织行动</small></span></div><div class="bubble b4"><i>观</i><span><b>观察</b><small>理解场合</small></span></div><div class="artcaption">不同的相处方式<br>组成独特的你</div></div>
+  </div>
+  <section class="section wrap"><div class="section-kicker">01 / 你将探索什么</div><h2>不是给你贴标签，<br>而是看见你的相处习惯。</h2><div class="features"><article class="feature"><div class="feature-icon">↗</div><small>RELATIONSHIPS</small><h3>你如何靠近别人</h3><p>从主动建立联系，到维持熟悉关系，观察你习惯怎样开启一段互动。</p></article><article class="feature"><div class="feature-icon">♡</div><small>EMOTIONAL CUES</small><h3>你如何回应他人</h3><p>面对情绪、误会和分歧时，你通常会倾听、协调，还是先给彼此空间？</p></article><article class="feature"><div class="feature-icon">◎</div><small>GROUP DYNAMICS</small><h3>你在群体中的位置</h3><p>当一群人聚在一起，你更自然地连接、组织、推动，还是观察和判断？</p></article></div></section>
+  <section class="invite wrap"><div><div class="section-kicker">READY WHEN YOU ARE</div><h2>从一次选择开始，<br>重新认识自己的相处方式。</h2></div><button class="primary" onclick="startQuiz()">开始 24 题 →</button></section>
+  <footer class="footer wrap"><span>关系观察室 · 自我探索测试 01</span><span>本测试用于趣味自我探索，不构成心理诊断或标准化测评。</span></footer>
+</section>
+<section id="quiz" class="quiz wrap">
+  <div class="quiz-head"><button class="text-button" onclick="exitQuiz()">← 退出测试</button><span>RELATIONSHIP FIELD NOTES · 01</span><span>已完成 <b id="answered">0</b> / 24</span></div>
+  <div class="progress"><div id="progressFill"></div></div>
+  <div class="quiz-layout"><div class="question"><div class="question-meta"><span id="questionNo">QUESTION 01</span><span class="question-count-label">按真实情况作答即可</span></div><h2 id="questionText"></h2><p class="hint">选择最接近你平时真实反应的一项，不必过度思考。</p><div class="options" id="options"></div><div class="quiz-controls"><button class="prev" id="prevBtn" onclick="previousQuestion()">← 上一题</button><div><span class="warning" id="warning"></span><button class="next" id="nextBtn" onclick="nextQuestion()">下一题 →</button></div></div><div class="mobile-count" id="mobileCount">第 1 题，共 24 题</div></div></div>
+</section>
+<section id="result" class="result wrap">
+  <div class="result-top"><span>RELATIONSHIP FIELD NOTES · PERSONAL REPORT</span><button class="text-button" onclick="restartQuiz()">↻ 重新测试</button></div>
+  <div class="result-intro"><span class="result-pill">✧ 你的关系角色画像已生成</span><h1>你在人际关系中的<br><em>主要角色</em></h1><p>以下结果来自你在 24 个日常情境中的选择，呈现的是本次回答中的行为倾向。</p></div>
+  <div class="primary-card"><div class="card-kicker"><span>YOUR PRIMARY ROLE</span><span>01 / 06</span></div><div class="primary-body"><div><h2 id="primaryName"></h2><p class="tagline" id="primaryTagline"></p><p class="summary" id="primarySummary"></p></div><div class="seal"><strong id="primaryCode">01</strong><small>ROLE</small></div></div><p class="tie" id="tieNote" hidden></p><div class="secondary"><span>你的辅助倾向</span><strong id="secondaryName"></strong><small id="secondaryTagline"></small></div></div>
+  <div class="report-grid"><article class="report-card"><div class="kicker">01 / YOUR PROFILE</div><h3>六维关系画像</h3><p class="report-sub">看看你在六种相处倾向上的相对表现。</p><div class="radar-wrap" id="radarWrap"></div><p class="radar-note">指数仅用于展示本次答题中的相对倾向，不代表与其他人的比较。</p></article><article class="report-card"><div class="kicker">02 / DIMENSION DETAILS</div><h3>维度表现</h3><p class="report-sub">每个维度由 4 道情境题组成。</p><div class="score-list" id="scoreList"></div></article></div>
+  <div class="insights"><article class="insight"><div class="kicker">03 / YOUR STRENGTHS</div><h3>你的关系优势</h3><ul id="strengths"></ul></article><article class="insight"><div class="kicker">04 / SOMETHING TO NOTICE</div><h3>可能忽略的盲区</h3><p id="blindspot"></p></article><article class="insight"><div class="kicker">05 / A SMALL SUGGESTION</div><h3>给你的相处建议</h3><p id="advice"></p></article><article class="insight"><div class="kicker">06 / HOW OTHERS MAY FEEL</div><h3>别人可能感受到的你</h3><p id="perspective"></p></article></div>
+  <div class="secondary-detail"><div><div class="kicker">YOUR SECONDARY ROLE</div><h3 id="secondaryDetailName"></h3><p id="secondarySummary"></p></div><span class="code" id="secondaryCode">D2</span></div>
+  <div class="personal-note"><div class="kicker">A NOTE FOR YOU</div><h3>留给你的一句话</h3><p id="personalNote"></p></div>
+  <div class="result-actions"><div><div class="kicker">KEEP THIS REPORT</div><h3>把这份完整的关系画像，留在手机里。</h3></div><button class="primary save-long-button" id="saveLongImageBtn" onclick="saveLongImage()">↓ 保存完整长图</button></div><div class="result-notice" id="resultNotice" aria-live="polite"></div>
+  <p class="disclaimer">这是一份基于自我报告情境选择生成的趣味探索结果，不是心理诊断、人格定论或经过标准化验证的心理测评。不同场景和人生阶段都可能让你的表现有所变化。</p>
+  <div class="result-bottom"><button class="text-button" onclick="restartQuiz()">↻ 重新测试</button><span>关系观察室 · 自我探索测试 01</span></div>
+</section>
+</main>
+<script>
+const dimensions=[
+{id:"D1",name:"关系主动性",short:"主动连接",range:"01—04",desc:"你如何开启关系、维持联系，并创造与人连接的机会。"},
+{id:"D2",name:"情绪关注与回应",short:"情绪回应",range:"05—08",desc:"你如何留意他人的状态，并选择倾听、关心或提供支持。"},
+{id:"D3",name:"群体组织与推动",short:"组织推动",range:"09—12",desc:"当一群人需要协作时，你是否愿意梳理任务、协调资源并推动行动。"},
+{id:"D4",name:"冲突处理与修复",short:"冲突修复",range:"13—16",desc:"面对误会、分歧和关系尴尬时，你通常如何表达、协调与修复。"},
+{id:"D5",name:"个人边界意识",short:"边界意识",range:"17—20",desc:"你如何表达自己的需求、拒绝不合适的要求，并维护个人空间。"},
+{id:"D6",name:"群体观察与判断",short:"观察判断",range:"21—24",desc:"你如何观察群体互动、理解场合规则，并判断何时以及如何参与。"}
+];
+const questions=[
+{id:"Q01",d:"D1",q:"第一次参加一个大家彼此熟悉的聚会，现场暂时没有人主动介绍你。你通常会怎么做？",o:[["A","主动向身边的人打招呼，简单介绍自己，顺势开启交流。",4],["B","先听一会儿，找到共同话题后自然加入。",3],["C","先待在熟悉的人旁边，被别人搭话时再回应。",2],["D","暂时不刻意加入，等有人主动来找自己。",1]]},
+{id:"Q02",d:"D1",q:"你和一位原本关系不错的朋友，最近联系越来越少。没有发生矛盾，只是彼此都很忙。你更可能：",o:[["A","觉得关系自然变化很正常，不会特意做什么。",1],["B","对方联系时会热情回应，但自己通常不会主动开口。",2],["C","想到对方时，会主动发消息分享近况或有趣的事情。",3],["D","主动约一个时间聊天或见面，维持彼此的联系。",4]]},
+{id:"Q03",d:"D1",q:"你发现一个人和自己有很多共同兴趣，但你们还不认识。你会：",o:[["A","先看看对方分享的内容，等有合适的机会再互动。",2],["B","直接发消息，说明你们有共同兴趣，开启对话。",4],["C","在对方相关的内容下留言或回复，逐渐熟悉起来。",3],["D","暂时不行动，觉得以后有机会再认识也可以。",1]]},
+{id:"Q04",d:"D1",q:"你在网上看到一件有趣的东西，突然想起一位很久没联系的朋友。你通常会：",o:[["A","自己看完觉得有趣就好，不一定会联系对方。",1],["B","点赞或转发给对方，但不一定主动聊天。",2],["C","发给对方，并附上一句“看到这个突然想到你”。",3],["D","借此开启聊天，顺便问问近况，甚至约时间见面。",4]]},
+{id:"Q05",d:"D2",q:"一次聚会中，一位平时很健谈的朋友突然变得安静。别人问他怎么了，他只是说“没事”。你通常会：",o:[["A","觉得他可能只是累了，不特别留意，继续参加聚会。",1],["B","注意到他的变化，但不继续追问，给他一些空间。",2],["C","聚会结束后，私下发消息问问他最近怎么样。",3],["D","温和地告诉他，你感觉他今天和平时不太一样，如果想聊，你愿意听。",4]]},
+{id:"Q06",d:"D2",q:"一位朋友最近反复向你讲述同一件烦心事，似乎一直没有得到解决。你通常会：",o:[["A","如果一直没有新的进展，会逐渐把话题转开。",1],["B","简单安慰几句，希望他不要一直陷在这件事里。",2],["C","耐心听他讲，并询问这件事最近对他的影响。",3],["D","询问他现在最困扰的是什么，以及他更希望得到倾听还是一起寻找办法。",4]]},
+{id:"Q07",d:"D2",q:"朋友告诉你一件事情：虽然最终达成了目标，但结果和原本的期待有很大差距。他说：“算了，至少完成了。”你会怎么回应？",o:[["A","先肯定他完成了目标，不特别讨论其他感受。",1],["B","问问他对这个结果是否满意，给他机会表达。",2],["C","感觉他可能既松了一口气，又有一些失落，于是询问自己理解得对不对。",3],["D","进一步了解他最不满意的地方，以及这件事对他意味着什么。",4]]},
+{id:"Q08",d:"D2",q:"一位朋友向你讲述一件烦恼，但他的表达有些混乱，甚至自己也说不清楚究竟哪里难受。你通常会：",o:[["A","先提出一个解决办法，帮助他从问题本身入手。",1],["B","表示理解和安慰，但不太继续追问细节。",2],["C","耐心听完，让他慢慢把事情说完整。",3],["D","通过复述和提问，帮助他理清自己的感受，并确认自己是否理解正确。",4]]},
+{id:"Q09",d:"D3",q:"一群朋友想安排一次短途出游，大家都说想去，却迟迟没人推进。你更可能：",o:[["A","先听听大家的想法，等有人提出具体安排。",2],["B","主动整理目的地、时间和预算，给大家一个可选方案。",4],["C","先查一些交通或地点信息，提供给负责安排的人参考。",3],["D","觉得跟着大家的安排就好，不太参与组织。",1]]},
+{id:"Q10",d:"D3",q:"小组合作开始了，但大家都不太清楚各自要做什么。你会怎么做？",o:[["A","主动梳理任务，并和大家确认分工与时间。",4],["B","先完成分配给自己的部分，其他事情等负责人安排。",1],["C","提出一个分工建议，让大家讨论后再确定。",3],["D","先观察一会儿，看看谁会自然承担协调工作。",2]]},
+{id:"Q11",d:"D3",q:"朋友们讨论了一个很有意思的活动点子，但聊了很久还是没有开始。你更可能：",o:[["A","主动提出时间表和第一步，带着大家开始行动。",4],["B","认领其中一件自己能做的事，先把一部分落实。",3],["C","觉得想法归想法，等有人认真推进再参与。",1],["D","先问大家卡在哪里，再帮忙把眼前的障碍理清。",3]]},
+{id:"Q12",d:"D3",q:"你负责协助安排一场多人活动，每个人的时间和需求都不太一样。你会：",o:[["A","收集每个人的限制条件，统筹出一个清晰安排。",4],["B","建议简化活动流程，减少需要协调的环节。",3],["C","做好自己负责的部分，其他安排交给主要负责人。",2],["D","尽量配合大家，避免自己承担协调工作。",1]]},
+{id:"Q13",d:"D4",q:"朋友误解了你的意思，并因此对你有些不满。你通常会：",o:[["A","马上解释自己的本意，并问问对方是哪里理解不同。",4],["B","等双方情绪平稳一些，再找机会把事情说清楚。",3],["C","不太想把事情闹大，希望过一阵就自然过去。",1],["D","说明自己的立场，但不一定继续讨论对方的感受。",2]]},
+{id:"Q14",d:"D4",q:"两位关系不错的朋友发生争执，双方都向你讲了自己的委屈。你更可能：",o:[["A","不介入他们之间的事，让他们自己处理。",1],["B","分别听清双方的想法，确认他们是否愿意一起沟通。",4],["C","先劝双方冷静下来，避免矛盾继续升级。",2],["D","帮助他们找到争执中真正需要解决的具体问题。",3]]},
+{id:"Q15",d:"D4",q:"在一群人讨论时，有人当面否定了你的观点。你通常会：",o:[["A","询问对方的理由，再围绕事实和观点继续讨论。",4],["B","清楚地表达自己的立场，也愿意为观点辩护。",3],["C","用玩笑带过，避免现场气氛变得尴尬。",1],["D","先表示不同意，等讨论结束后再私下沟通。",2]]},
+{id:"Q16",d:"D4",q:"一次争执过后，你和对方再次见面，气氛明显有些尴尬。你会：",o:[["A","主动发消息提起这件事，邀请对方找时间聊聊。",4],["B","先正常相处，看看之后是否有自然谈开的机会。",2],["C","尽量像什么都没发生一样，不再提起争执。",1],["D","先想想自己在其中的部分，再向对方说明并听听他的看法。",3]]},
+{id:"Q17",d:"D5",q:"朋友临时请你帮一个忙，但你当天已经安排得很满。你更可能：",o:[["A","坦白说明现在抽不开身，必要时给出其他可行建议。",4],["B","先答应下来，再想办法挤出时间完成。",1],["C","告诉对方自己很忙，但不太明确地拒绝。",3],["D","先问清楚截止时间和具体工作量，再判断能否答应。",2]]},
+{id:"Q18",d:"D5",q:"有人经常在你休息或忙碌时发消息，并期待你马上回复。你会：",o:[["A","明确告诉对方自己通常什么时候方便回复。",4],["B","看到消息就尽量马上回复，免得对方等待。",1],["C","先把消息静音，等有空再处理，但不特别说明。",2],["D","按自己的节奏回复，必要时说明自己需要休息时间。",3]]},
+{id:"Q19",d:"D5",q:"聚会时，有人当着大家的面问起你不太想公开的私人事情。你通常会：",o:[["A","礼貌地表示这个话题不太方便在这里聊。",4],["B","简单含糊地回答，尽量不让场面尴尬。",2],["C","即使不太舒服，也尽量完整回答对方。",1],["D","自然地把话题转到别处，不直接说明自己的界限。",3]]},
+{id:"Q20",d:"D5",q:"朋友邀请你参加一项你确实不感兴趣的活动。你更可能：",o:[["A","直接而友善地拒绝，不勉强自己参加。",4],["B","担心拒绝会让对方失望，最后还是答应参加。",1],["C","先说可能有空，之后再找机会婉拒。",2],["D","说明自己对这项活动兴趣不大，同时提出其他见面方式。",3]]},
+{id:"Q21",d:"D6",q:"你加入一个已经相处很久、彼此十分熟悉的朋友圈。刚开始你通常会：",o:[["A","先观察大家彼此熟悉的程度、常聊的话题和互动方式。",4],["B","先和坐在身边的人聊起来，再慢慢熟悉整个群体。",3],["C","遇到自己熟悉的话题就直接加入，不太考虑群体原有节奏。",2],["D","主要等待别人介绍或邀请自己参与。",1]]},
+{id:"Q22",d:"D6",q:"多人讨论时，你发现有一个人总是占据大部分发言时间。你更可能：",o:[["A","留意谁还没表达，找合适时机让不同的人参与进来。",4],["B","专注表达自己的想法，不太留意其他人的发言分布。",1],["C","适时提出一个开放问题，让其他人也有机会说话。",3],["D","直接指出对方说得太多，希望他把机会让出来。",2]]},
+{id:"Q23",d:"D6",q:"你进入一个不太熟悉的群体，发现他们有一些你不了解的相处习惯。你会：",o:[["A","先观察大家如何互动，再逐渐调整自己的参与方式。",4],["B","私下询问熟悉其中情况的人，了解群体习惯。",3],["C","保持自己平时的方式，不特别留意群体习惯。",1],["D","尽量少说话，避免因为不了解情况而说错话。",2]]},
+{id:"Q24",d:"D6",q:"在一个新团队里，成员的沟通方式和做事节奏差异很大。你通常会：",o:[["A","观察每个人的沟通习惯，再调整与他们合作的方式。",4],["B","根据最初印象，快速判断每个人适合承担什么角色。",2],["C","先专注自己的任务，尽量不受其他人的风格影响。",1],["D","直接询问每个人偏好的合作方式，再决定如何配合。",3]]}
+];
+const roles={
+D1:{name:"关系连接者",tag:"你常常是关系开始流动的那个人。",summary:"你倾向于主动创造联系，也愿意花心思让关系保持温度。对你来说，关系不是完全靠缘分发生的事，适时的一条消息、一次邀约，都能成为重新靠近的起点。",strengths:["愿意主动打开交流","能把分散的人和话题连接起来","会通过持续互动维系熟悉感"],blind:"有时可能把维系关系的责任揽得太多，或在对方回应较少时仍持续投入。",advice:"保留你的主动，同时留意关系是否有来有往。好的连接不需要永远由同一个人发起。",view:"别人可能觉得你容易接近、愿意开启话题，也可能习惯由你来打破沉默。",note:"主动靠近很难得，但你也值得被别人主动想起。"},
+D2:{name:"情绪支持者",tag:"你会为别人的感受留出空间。",summary:"你倾向于留意他人的状态，并认真回应对方正在经历的事情。你不一定急着给答案，更可能先听清楚对方需要什么，让人感到自己的感受被看见。",strengths:["愿意倾听并理解不同感受","会关注言语之外的状态变化","能根据对方需要调整回应方式"],blind:"有时可能投入过多精力承接别人的情绪，却忘记检查自己是否也需要休息。",advice:"关心别人时，也可以直接询问对方需要倾听还是建议；同时给自己的情绪留出位置。",view:"别人可能觉得你愿意听、比较细腻，也可能在烦恼时自然想到找你聊聊。",note:"你可以接住别人的情绪，也不用每一次都替别人扛下来。"},
+D3:{name:"群体推动者",tag:"你擅长把一群人的想法变成下一步行动。",summary:"当事情停留在讨论阶段时，你倾向于帮助大家理清目标、安排分工并找到开始的方法。你在群体中的价值，常常体现在让事情真正向前走。",strengths:["善于梳理任务和安排步骤","愿意承担协调与推进责任","能把模糊想法转化为具体行动"],blind:"有时可能太快进入解决问题的状态，忽略了其他人还需要表达或参与决定。",advice:"推动之前先确认大家的期待和意愿，把安排变成共同决定，而不是独自扛起所有事情。",view:"别人可能觉得你有行动力、靠谱，遇到需要组织的事情时会自然想到你。",note:"你能把事情往前推，也别忘了让自己偶尔停一停。"},
+D4:{name:"冲突协调者",tag:"你愿意让难以开口的事情有机会被说清楚。",summary:"面对误解和分歧，你倾向于理解问题发生在哪里，并寻找可以继续沟通的方式。你不一定追求表面和气，更在意双方能否把真正的问题说出来。",strengths:["愿意面对而不是一味回避分歧","能尝试理解不同立场","重视关系修复和有效沟通"],blind:"有时可能过度承担调和责任，或把本该由当事人解决的问题揽到自己身上。",advice:"协调不等于替所有人负责。先确认对方是否需要你介入，也允许有些分歧暂时存在。",view:"别人可能觉得你愿意讲道理、能沟通，也可能在关系尴尬时期待你先开口。",note:"愿意把话说开是勇气，但不是每段关系都要由你来修补。"},
+D5:{name:"边界守护者",tag:"你重视关系，也重视在关系里保有自己。",summary:"你倾向于认真看待个人空间、时间和真实意愿。你并不一定疏离，而是希望关系建立在尊重和自愿之上，不必通过不断迁就来证明在乎。",strengths:["较能表达自己的限制和需求","重视彼此的个人空间","不容易为了表面和谐而完全放弃意愿"],blind:"有时可能把保护空间变成过早抽离，或没有及时解释自己的想法，让别人难以理解。",advice:"边界可以坚定，也可以温和。清楚说明原因和替代方式，往往能让关系更容易理解彼此。",view:"别人可能觉得你有自己的节奏、比较独立，也知道什么事情对你来说合适或不合适。",note:"你可以温和地拒绝，不必用委屈自己来证明在乎。"},
+D6:{name:"观察判断者",tag:"你常常先看懂互动，再决定如何加入。",summary:"你倾向于观察群体中的互动方式、每个人的表达习惯和场合节奏，再选择适合自己的参与方式。你不一定是最先发言的人，但往往会先收集足够的情境信息。",strengths:["留意群体互动和场合变化","会根据不同对象调整沟通方式","不急于在信息不足时作出判断"],blind:"有时可能观察得太久，错过主动表达或建立联系的机会，也可能让别人误以为你不想参与。",advice:"观察可以帮助你理解场合，但不必等到完全确定才行动。适度表达，也能让别人更了解你。",view:"别人可能觉得你沉稳、会看场合，也可能一开始不太容易读懂你的想法。",note:"看懂场合是你的细心，也别忘了给别人机会看见真实的你。"}
+};
+let current=0,answers={};
+const $=id=>document.getElementById(id);
+function renderQuestion(){let q=questions[current];$("questionNo").textContent="QUESTION "+String(current+1).padStart(2,"0");$("questionText").textContent=q.q;$("options").innerHTML=q.o.map(([key,label])=>`<button class="option ${answers[q.id]===key?"selected":""}" onclick="selectAnswer('${key}')" aria-pressed="${answers[q.id]===key}"><span class="option-letter">${key}</span><span class="option-text">${label}</span><span class="option-check">${answers[q.id]===key?"✓":"›"}</span></button>`).join("");$("answered").textContent=Object.keys(answers).length;$("progressFill").style.width=(Object.keys(answers).length/24*100)+"%";$("prevBtn").disabled=current===0;$("nextBtn").textContent=current===23?"查看我的结果 →":"下一题 →";$("mobileCount").textContent=`第 ${current+1} 题，共 24 题`;$("warning").textContent="";window.scrollTo({top:0,behavior:"smooth"})}
+function selectAnswer(key){answers[questions[current].id]=key;renderQuestion()}
+const ACCESS_CODE="8080"; // Lightweight front-end entry gate, not secure authentication.
+function startQuiz(){
+  const gate=$("codeGate"),input=$("accessCode");
+  $("gateError").textContent="";input.value="";
+  gate.classList.add("open");gate.setAttribute("aria-hidden","false");
+  document.body.style.overflow="hidden";
+  setTimeout(()=>input.focus(),80);
+}
+function closeCodeGate(){
+  const gate=$("codeGate");
+  gate.classList.remove("open");gate.setAttribute("aria-hidden","true");
+  document.body.style.overflow="";
+}
+function verifyCode(event){
+  event.preventDefault();
+  const input=$("accessCode");
+  if(input.value.trim()!==ACCESS_CODE){
+    $("gateError").textContent="验证码不正确，请重新输入。";
+    input.select();return;
+  }
+  closeCodeGate();
+  current=0;answers={};
+  $("intro").style.display="none";$("result").style.display="none";$("quiz").style.display="block";
+  renderQuestion();
+}
+document.addEventListener("keydown",event=>{
+  if(event.key==="Escape"&&$("codeGate").classList.contains("open"))closeCodeGate();
+});
+function exitQuiz(){if(confirm("确定退出测试吗？当前已选答案将不会保留。")){$("quiz").style.display="none";$("intro").style.display="block";window.scrollTo(0,0)}}
+function previousQuestion(){if(current>0){current--;renderQuestion()}}
+function nextQuestion(){if(!answers[questions[current].id]){$("warning").textContent="请先选择一个答案";return}if(current<23){current++;renderQuestion()}else showResult()}
+function calculate(){let scores=dimensions.map(d=>{let qs=questions.filter(q=>q.d===d.id),score=qs.reduce((s,q)=>s+(q.o.find(o=>o[0]===answers[q.id])?.[2]||0),0);return {...d,score,index:Math.round((score-4)/12*100)}});let ranked=[...scores].sort((a,b)=>b.score-a.score||a.id.localeCompare(b.id));return {scores,ranked,primary:ranked[0],secondary:ranked[1],ties:ranked.filter(x=>x.score===ranked[0].score)}}
+function makeRadar(scores){let c=150,r=100,n=6;let pt=(i,v)=>{let a=-Math.PI/2+Math.PI*2*i/n;return [c+Math.cos(a)*r*v,c+Math.sin(a)*r*v]};let poly=(v)=>scores.map((s,i)=>pt(i,v).join(",")).join(" ");let area=scores.map((s,i)=>pt(i,s.index/100).join(",")).join(" ");let labels=scores.map((s,i)=>{let a=-Math.PI/2+Math.PI*2*i/n,x=c+Math.cos(a)*132,y=c+Math.sin(a)*132,anchor=Math.abs(x-c)<10?"middle":x>c?"start":"end";return `<text x="${x}" y="${y}" text-anchor="${anchor}" dominant-baseline="middle" class="radar-label">${s.short}</text>`}).join("");let dots=scores.map((s,i)=>{let [x,y]=pt(i,s.index/100);return `<circle cx="${x}" cy="${y}" r="4.5" class="radar-dot"/>`}).join("");let axes=scores.map((s,i)=>{let [x,y]=pt(i,1);return `<line x1="${c}" y1="${c}" x2="${x}" y2="${y}" class="radar-axis"/>`}).join("");return `<svg class="radar" viewBox="0 0 300 300" role="img" aria-label="六维关系画像雷达图">${[.25,.5,.75,1].map(v=>`<polygon points="${poly(v)}" class="radar-grid"/>`).join("")}${axes}<polygon points="${area}" class="radar-area"/>${dots}${labels}</svg>`}
+function showResult(){let r=calculate(),p=roles[r.primary.id],s=roles[r.secondary.id];$("quiz").style.display="none";$("result").style.display="block";$("primaryName").textContent=p.name;$("primaryTagline").textContent=p.tag;$("primarySummary").textContent=p.summary;$("primaryCode").textContent=r.primary.id.slice(1);$("secondaryName").textContent=s.name;$("secondaryTagline").textContent=s.tag;$("secondaryDetailName").textContent=s.name;$("secondarySummary").textContent=s.summary;$("secondaryCode").textContent=r.secondary.id;$("tieNote").hidden=r.ties.length<2;$("tieNote").textContent=r.ties.length>1?"本次回答呈现并列核心倾向："+r.ties.map(x=>roles[x.id].name).join(" · "):"";$("radarWrap").innerHTML=makeRadar(r.scores);$("scoreList").innerHTML=r.scores.map(x=>`<div class="score-item"><div class="score-label"><span>${x.name}</span><b>${x.score}<small> / 16</small></b></div><div class="score-track"><div class="score-fill" style="width:${x.index}%"></div></div></div>`).join("");$("strengths").innerHTML=p.strengths.map(x=>`<li>${x}</li>`).join("");$("blindspot").textContent=p.blind;$("advice").textContent=p.advice;$("perspective").textContent=p.view;$("personalNote").textContent=p.note;$("resultNotice").textContent="";window.scrollTo({top:0,behavior:"smooth"})}
+function restartQuiz(){
+  answers={};current=0;
+  $("result").style.display="none";
+  $("quiz").style.display="none";
+  $("intro").style.display="block";
+  $("resultNotice").textContent="";
+  window.scrollTo({top:0,behavior:"smooth"});
+}
+function wrapCanvasText(ctx,text,x,y,maxWidth,font,color,lineHeight){
+  ctx.font=font;ctx.fillStyle=color;
+  const paragraphs=String(text??"").split("\n");
+  for(let p=0;p<paragraphs.length;p++){
+    const chars=Array.from(paragraphs[p]);let line="";
+    if(chars.length===0){y+=lineHeight;continue}
+    for(const ch of chars){
+      const test=line+ch;
+      if(line && ctx.measureText(test).width>maxWidth){ctx.fillText(line,x,y);y+=lineHeight;line=ch}
+      else line=test;
+    }
+    if(line){ctx.fillText(line,x,y);y+=lineHeight}
+    if(p<paragraphs.length-1)y+=lineHeight*.25;
+  }
+  return y;
+}
+function drawPosterRoundRect(ctx,x,y,w,h,r,fill,stroke){
+  ctx.beginPath();ctx.moveTo(x+r,y);ctx.arcTo(x+w,y,x+w,y+h,r);ctx.arcTo(x+w,y+h,x,y+h,r);ctx.arcTo(x,y+h,x,y,r);ctx.arcTo(x,y,x+w,y,r);ctx.closePath();
+  if(fill){ctx.fillStyle=fill;ctx.fill()}
+  if(stroke){ctx.strokeStyle=stroke;ctx.lineWidth=2;ctx.stroke()}
+}
+function drawPosterLabel(ctx,text,x,y){ctx.font="20px sans-serif";ctx.fillStyle="#b96d55";ctx.fillText(text,x,y)}
+function drawPosterHeading(ctx,kicker,title,x,y){
+  drawPosterLabel(ctx,kicker,x,y);
+  ctx.font='500 36px "PingFang SC","Microsoft YaHei",sans-serif';ctx.fillStyle="#252b28";ctx.fillText(title,x,y+53);
+  return y+90;
+}
+function drawPosterRadar(ctx,scores,cx,cy,radius){
+  const n=scores.length,point=(i,v)=>{const a=-Math.PI/2+Math.PI*2*i/n;return [cx+Math.cos(a)*radius*v,cy+Math.sin(a)*radius*v]};
+  ctx.strokeStyle="#e2dbd0";ctx.lineWidth=2;
+  [.25,.5,.75,1].forEach(level=>{ctx.beginPath();scores.forEach((s,i)=>{const [x,y]=point(i,level);if(i===0)ctx.moveTo(x,y);else ctx.lineTo(x,y)});ctx.closePath();ctx.stroke()});
+  scores.forEach((s,i)=>{const [x,y]=point(i,1);ctx.beginPath();ctx.moveTo(cx,cy);ctx.lineTo(x,y);ctx.stroke()});
+  ctx.beginPath();scores.forEach((s,i)=>{const [x,y]=point(i,s.index/100);if(i===0)ctx.moveTo(x,y);else ctx.lineTo(x,y)});ctx.closePath();ctx.fillStyle="rgba(185,109,85,.17)";ctx.fill();ctx.strokeStyle="#b96d55";ctx.lineWidth=4;ctx.stroke();
+  scores.forEach((s,i)=>{const [x,y]=point(i,s.index/100);ctx.beginPath();ctx.arc(x,y,7,0,Math.PI*2);ctx.fillStyle="#b96d55";ctx.fill();ctx.strokeStyle="#fffdf8";ctx.lineWidth=3;ctx.stroke()});
+  scores.forEach((s,i)=>{const a=-Math.PI/2+Math.PI*2*i/n,x=cx+Math.cos(a)*(radius+47),y=cy+Math.sin(a)*(radius+47);ctx.font='21px "PingFang SC","Microsoft YaHei",sans-serif';ctx.fillStyle="#777b72";ctx.textAlign=Math.abs(x-cx)<15?"center":x>cx?"left":"right";ctx.textBaseline="middle";ctx.fillText(s.short,x,y)});
+  ctx.textAlign="left";ctx.textBaseline="alphabetic";
+}
+function canvasTextLines(ctx,text,maxWidth,font){
+  ctx.font=font;const result=[];
+  String(text??"").split("\n").forEach(paragraph=>{
+    if(paragraph===""){result.push("");return}
+    let line="";
+    for(const ch of Array.from(paragraph)){
+      const test=line+ch;
+      if(line&&ctx.measureText(test).width>maxWidth){result.push(line);line=ch}
+      else line=test;
+    }
+    if(line)result.push(line);
+  });
+  return result;
+}
+function paintCanvasLines(ctx,lines,x,y,font,color,lineHeight){
+  ctx.font=font;ctx.fillStyle=color;
+  lines.forEach((line,index)=>ctx.fillText(line,x,y+index*lineHeight));
+  return y+lines.length*lineHeight;
+}
+function posterSectionHeading(ctx,kicker,title,x,y){
+  ctx.font="19px sans-serif";ctx.fillStyle="#b96d55";ctx.fillText(kicker,x,y);
+  ctx.font='500 36px "PingFang SC","Microsoft YaHei",sans-serif';ctx.fillStyle="#252b28";ctx.fillText(title,x,y+55);
+  return y+100;
+}
+async function saveLongImage(){
+  const button=$("saveLongImageBtn"),notice=$("resultNotice");
+  if(button){button.disabled=true;button.textContent="正在生成长图…"}
+  notice.textContent="正在整理完整报告，请稍等。";
+  try{
+    const result=calculate(),primary=roles[result.primary.id],secondary=roles[result.secondary.id];
+    const canvas=document.createElement("canvas");canvas.width=1080;canvas.height=8500;
+    const ctx=canvas.getContext("2d");if(!ctx)throw new Error("canvas unavailable");
+    ctx.fillStyle="#f6f2ea";ctx.fillRect(0,0,1080,8500);
+    ctx.fillStyle="#e6e9df";ctx.beginPath();ctx.arc(1000,150,255,0,Math.PI*2);ctx.fill();
+    ctx.fillStyle="#ead8ce";ctx.beginPath();ctx.arc(45,8200,290,0,Math.PI*2);ctx.fill();
+    const left=82,right=998,width=916;
+    let y=82;
+
+    // Header and report title.
+    ctx.strokeStyle="#d8cfc1";ctx.lineWidth=2;ctx.beginPath();ctx.moveTo(left,y+22);ctx.lineTo(right,y+22);ctx.stroke();
+    ctx.font="22px sans-serif";ctx.fillStyle="#777b72";ctx.fillText("关系观察室  ·  自我探索测试 01",left,y);
+    ctx.textAlign="right";ctx.font="18px monospace";ctx.fillText("PERSONAL REPORT",right,y);ctx.textAlign="left";
+    y+=115;
+    ctx.font='34px "PingFang SC","Microsoft YaHei",sans-serif';ctx.fillStyle="#777b72";ctx.fillText("你在人际关系中的主要角色",left,y);
+    y+=80;
+
+    // Primary result card. Measure first, then paint the background and all text.
+    const roleNameFont='bold 78px "PingFang SC","Microsoft YaHei",sans-serif';
+    const taglineFont='30px "PingFang SC","Microsoft YaHei",sans-serif';
+    const summaryFont='25px "PingFang SC","Microsoft YaHei",sans-serif';
+    const taglineLines=canvasTextLines(ctx,primary.tag,width,taglineFont);
+    const summaryLines=canvasTextLines(ctx,primary.summary,width,summaryFont);
+    const tieText=result.ties.length>1?"本次回答呈现并列核心倾向："+result.ties.map(item=>roles[item.id].name).join(" · "):"";
+    const tieLines=tieText?canvasTextLines(ctx,tieText,width,'21px sans-serif'):[];
+    const cardTop=y,cardHeight=90+88+taglineLines.length*43+22+summaryLines.length*41+(tieLines.length?tieLines.length*34+12:0)+105;
+    drawPosterRoundRect(ctx,55,cardTop,970,cardHeight,28,"#eee7dd","#d8c9bc");
+    let ty=cardTop+48;
+    drawPosterLabel(ctx,"YOUR PRIMARY ROLE",left,ty);
+    ty+=83;
+    ctx.font=roleNameFont;ctx.fillStyle="#252b28";ctx.fillText(primary.name,left,ty);
+    ty+=55;
+    ty=paintCanvasLines(ctx,taglineLines,left,ty,taglineFont,"#b96d55",43)+14;
+    ty=paintCanvasLines(ctx,summaryLines,left,ty,summaryFont,"#676960",41)+10;
+    if(tieLines.length)ty=paintCanvasLines(ctx,tieLines,left,ty,'21px sans-serif',"#856a5c",34)+8;
+    ctx.strokeStyle="#d9cfc2";ctx.lineWidth=2;ctx.beginPath();ctx.moveTo(left,ty+10);ctx.lineTo(right,ty+10);ctx.stroke();
+    ty+=56;
+    ctx.font="21px sans-serif";ctx.fillStyle="#777b72";ctx.fillText("你的辅助倾向",left,ty);
+    ctx.font='bold 35px "PingFang SC","Microsoft YaHei",sans-serif';ctx.fillStyle="#465348";ctx.fillText(secondary.name,left+190,ty+2);
+    y=cardTop+cardHeight+70;
+
+    // Radar chart with all six result dimensions.
+    y=posterSectionHeading(ctx,"01 / YOUR PROFILE","六种相处倾向的整体画像",left,y);
+    const radarTop=y-18,radarHeight=475;
+    drawPosterRoundRect(ctx,55,radarTop,970,radarHeight,24,"#fffdf8","#ded8cc");
+    drawPosterRadar(ctx,result.scores,540,radarTop+235,142);
+    ctx.font="18px sans-serif";ctx.fillStyle="#777b72";ctx.textAlign="center";
+    ctx.fillText("呈现你本次答题中的相对倾向",540,radarTop+445);ctx.textAlign="left";
+    y=radarTop+radarHeight+62;
+
+    // Dimension score bars.
+    y=posterSectionHeading(ctx,"02 / SCORE DETAILS","各项表现",left,y);
+    const scoreTop=y-18,scoreHeight=105+result.scores.length*66;
+    drawPosterRoundRect(ctx,55,scoreTop,970,scoreHeight,24,"#fffdf8","#ded8cc");
+    let sy=scoreTop+55;
+    result.scores.forEach(score=>{
+      ctx.font='22px "PingFang SC","Microsoft YaHei",sans-serif';ctx.fillStyle="#343a35";ctx.fillText(score.name,left+20,sy);
+      ctx.textAlign="right";ctx.font="21px monospace";ctx.fillStyle="#343a35";ctx.fillText(score.score+" / 16",right-20,sy);ctx.textAlign="left";
+      drawPosterRoundRect(ctx,left+20,sy+18,850,9,5,"#eee9df",null);
+      drawPosterRoundRect(ctx,left+20,sy+18,850*score.index/100,9,5,"#b96d55",null);
+      sy+=66;
+    });
+    y=scoreTop+scoreHeight+65;
+
+    // Strengths card.
+    const strengthText=primary.strengths.map(item=>"•  "+item).join("\n");
+    const strengthLines=canvasTextLines(ctx,strengthText,width-54,'24px "PingFang SC","Microsoft YaHei",sans-serif');
+    const strengthTop=y,strengthHeight=125+strengthLines.length*42;
+    drawPosterRoundRect(ctx,55,strengthTop,970,strengthHeight,22,"#fffdf8","#ded8cc");
+    drawPosterLabel(ctx,"03 / YOUR STRENGTHS",left+25,strengthTop+38);
+    ctx.font='500 31px "PingFang SC","Microsoft YaHei",sans-serif';ctx.fillStyle="#252b28";ctx.fillText("你的关系优势",left+25,strengthTop+88);
+    paintCanvasLines(ctx,strengthLines,left+25,strengthTop+132,'24px "PingFang SC","Microsoft YaHei",sans-serif',"#686c64",42);
+    y=strengthTop+strengthHeight+18;
+
+    // The three explanatory sections.
+    const insightCards=[
+      ["04 / SOMETHING TO NOTICE","可能忽略的盲区",primary.blind],
+      ["05 / A SMALL SUGGESTION","给你的相处建议",primary.advice],
+      ["06 / HOW OTHERS MAY FEEL","别人可能感受到的你",primary.view]
+    ];
+    for(const item of insightCards){
+      const bodyLines=canvasTextLines(ctx,item[2],width-54,'23px "PingFang SC","Microsoft YaHei",sans-serif');
+      const top=y,height=125+bodyLines.length*40;
+      drawPosterRoundRect(ctx,55,top,970,height,22,"#fffdf8","#ded8cc");
+      drawPosterLabel(ctx,item[0],left+25,top+38);
+      ctx.font='500 30px "PingFang SC","Microsoft YaHei",sans-serif';ctx.fillStyle="#252b28";ctx.fillText(item[1],left+25,top+88);
+      paintCanvasLines(ctx,bodyLines,left+25,top+133,'23px "PingFang SC","Microsoft YaHei",sans-serif',"#686c64",40);
+      y=top+height+18;
+    }
+
+    // Secondary tendency.
+    const secondaryLines=canvasTextLines(ctx,secondary.summary,width-54,'23px "PingFang SC","Microsoft YaHei",sans-serif');
+    const secondaryTop=y+8,secondaryHeight=145+secondaryLines.length*40;
+    drawPosterRoundRect(ctx,55,secondaryTop,970,secondaryHeight,22,"#e6e9df","#d7dfd3");
+    drawPosterLabel(ctx,"07 / YOUR SECONDARY ROLE",left+25,secondaryTop+38);
+    ctx.font='500 34px "PingFang SC","Microsoft YaHei",sans-serif';ctx.fillStyle="#465348";ctx.fillText(secondary.name,left+25,secondaryTop+91);
+    paintCanvasLines(ctx,secondaryLines,left+25,secondaryTop+137,'23px "PingFang SC","Microsoft YaHei",sans-serif',"#626e62",40);
+    y=secondaryTop+secondaryHeight+22;
+
+    // A short, personal closing line.
+    const noteLines=canvasTextLines(ctx,primary.note,width-60,'31px "PingFang SC","Microsoft YaHei",sans-serif');
+    const noteTop=y,noteHeight=125+noteLines.length*49;
+    drawPosterRoundRect(ctx,55,noteTop,970,noteHeight,22,"#f0e9dd","#dfd4c5");
+    drawPosterLabel(ctx,"A NOTE FOR YOU",left+27,noteTop+39);
+    ctx.font='500 27px "PingFang SC","Microsoft YaHei",sans-serif';ctx.fillStyle="#252b28";ctx.fillText("留给你的一句话",left+27,noteTop+83);
+    paintCanvasLines(ctx,noteLines,left+27,noteTop+132,'31px "PingFang SC","Microsoft YaHei",sans-serif',"#665d52",49);
+    y=noteTop+noteHeight+48;
+
+    // Disclaimer and footer are part of the saved report too.
+    const disclaimer="这是一份基于自我报告情境选择生成的趣味探索结果，不是心理诊断、人格定论或经过标准化验证的心理测评。不同场景和人生阶段都可能让你的表现有所变化。";
+    const disclaimerLines=canvasTextLines(ctx,disclaimer,width,'18px "PingFang SC","Microsoft YaHei",sans-serif');
+    paintCanvasLines(ctx,disclaimerLines,left,y,'18px "PingFang SC","Microsoft YaHei",sans-serif',"#777b72",30);
+    y+=disclaimerLines.length*30+35;
+    ctx.strokeStyle="#d8cfc1";ctx.beginPath();ctx.moveTo(left,y);ctx.lineTo(right,y);ctx.stroke();y+=38;
+    ctx.font="18px sans-serif";ctx.fillStyle="#777b72";ctx.fillText("关系观察室 · 自我探索测试 01",left,y);
+
+    // Crop the working canvas to the exact poster height.
+    const finalCanvas=document.createElement("canvas");finalCanvas.width=1080;finalCanvas.height=Math.ceil(y+60);
+    const finalCtx=finalCanvas.getContext("2d");
+    finalCtx.drawImage(canvas,0,0,1080,finalCanvas.height,0,0,1080,finalCanvas.height);
+    const blob=await new Promise(resolve=>finalCanvas.toBlob(resolve,"image/png"));
+    if(!blob)throw new Error("image export failed");
+
+    // On supported phones, open the system share sheet so the user can choose Save Image/Photos.
+    // Other browsers download the PNG, which can then be saved to the photo library from the file viewer.
+    let shared=false;
+    if(typeof File!=="undefined"&&navigator.share&&navigator.canShare){
+      try{
+        const file=new File([blob],"我的关系角色画像_完整长图.png",{type:"image/png"});
+        if(navigator.canShare({files:[file]})){
+          await navigator.share({files:[file],title:"我的关系角色画像"});
+          shared=true;
+          notice.textContent="已打开手机系统菜单；选择“存储图像”或“保存图片”，即可存入相册。";
+        }
+      }catch(error){
+        if(error&&error.name==="AbortError")throw error;
+      }
+    }
+    if(!shared){
+      const url=URL.createObjectURL(blob),a=document.createElement("a");
+      a.href=url;a.download="我的关系角色画像_完整长图.png";document.body.appendChild(a);a.click();a.remove();
+      setTimeout(()=>URL.revokeObjectURL(url),2000);
+      notice.textContent="完整长图已下载。若手机没有直接保存到相册，可在下载文件中打开图片，再选择“保存到照片/相册”。";
+    }
+  }catch(error){
+    if(error&&error.name==="AbortError")notice.textContent="已取消保存。需要时可以再次点击保存完整长图。";
+    else{console.error(error);notice.textContent="长图生成遇到问题，请刷新页面后再试一次。";}
+  }finally{
+    if(button){button.disabled=false;button.textContent="↓ 保存完整长图"}
+  }
+}
+function roundRect(ctx,x,y,w,h,r){ctx.beginPath();ctx.moveTo(x+r,y);ctx.arcTo(x+w,y,x+w,y+h,r);ctx.arcTo(x+w,y+h,x,y+h,r);ctx.arcTo(x,y+h,x,y,r);ctx.arcTo(x,y,x+w,y,r);ctx.closePath()}
+
+</script>
+</body>
+</html>
